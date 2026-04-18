@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="MSH official store - Premium electronics and gear">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MSH Official Store | Premium Tech</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-text">MSH</span><span class="logo-dot">.</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="#home" class="active">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#features">Features</a></li>
+                <li><a href="#about">About</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="ph ph-magnifying-glass"></i></button>
+                <button class="icon-btn cart-btn" id="cart-btn" aria-label="Cart">
+                    <i class="ph ph-shopping-bag"></i>
+                    <span class="cart-badge" id="cart-count">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="menu-btn" aria-label="Menu"><i class="ph ph-list"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-bg">
+                <img src="./assets/hero_bg.png" alt="Abstract Premium Background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <h1 class="hero-title">Next-Gen Tech,<br>Delivered.</h1>
+                <p class="hero-subtitle">Elevate your lifestyle with cutting-edge electronics, curated for the modern trailblazer.</p>
+                <div class="hero-cta">
+                    <a href="#shop" class="btn btn-primary">Explore Now <i class="ph ph-arrow-right"></i></a>
+                    <a href="#shop" class="btn btn-secondary">View Collection</a>
+                </div>
+            </div>
+            <div class="hero-scroll">
+                <p>Scroll down</p>
+                <i class="ph ph-arrow-down"></i>
+            </div>
+        </section>
+
+        <section id="shop" class="products-section">
+            <div class="section-header">
+                <h2 class="section-title">Trending Now</h2>
+                <div class="title-underline"></div>
+            </div>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="./assets/prod_headphones.png" alt="Aero Wireless Headphones" class="product-image">
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Audio</span>
+                        <h3 class="product-name">Aero Wireless Headphones</h3>
+                        <div class="product-rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-half ph-star"></i>
+                            <span class="reviews">(124)</span>
+                        </div>
+                        <div class="product-bottom">
+                            <span class="product-price">$299.00</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(299.00)"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="./assets/prod_keyboard.png" alt="Nexus Mechanical Keyboard" class="product-image">
+                        <div class="product-badge bg-accent">New</div>
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Peripherals</span>
+                        <h3 class="product-name">Nexus Mechanical Keyboard</h3>
+                         <div class="product-rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i>
+                            <span class="reviews">(89)</span>
+                        </div>
+                        <div class="product-bottom">
+                            <span class="product-price">$149.99</span>
+                            <button class="add-to-cart-btn" onclick="addToCart(149.99)"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="./assets/prod_watch.png" alt="Onyx Smart Watch Series X" class="product-image">
+                        <div class="product-badge bg-primary">Sale</div>
+                        <div class="product-actions">
+                            <button class="action-btn" title="Add to Wishlist"><i class="ph ph-heart"></i></button>
+                            <button class="action-btn" title="Quick View"><i class="ph ph-eye"></i></button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <span class="product-category">Wearables</span>
+                        <h3 class="product-name">Onyx Smart Watch Series X</h3>
+                         <div class="product-rating">
+                            <i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph-fill ph-star"></i><i class="ph ph-star"></i>
+                            <span class="reviews">(56)</span>
+                        </div>
+                        <div class="product-bottom">
+                            <div class="price-wrap">
+                                <span class="product-price">$349.00</span>
+                                <span class="product-old-price">$450.00</span>
+                            </div>
+                            <button class="add-to-cart-btn" onclick="addToCart(349.00)"><i class="ph ph-shopping-bag"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="banner-section">
+            <div class="banner-container">
+                <div class="banner-content">
+                    <h2>Upgrade Your Setup</h2>
+                    <p>Experience the ultimate performance with our premium tech collection. Don't miss out on our limited time offers.</p>
+                    <a href="#shop" class="btn btn-primary">Shop Collection</a>
+                </div>
+                <!-- CSS abstract shapes -->
+                <div class="shape shape-1"></div>
+                <div class="shape shape-2"></div>
+            </div>
+        </section>
+
+        <section id="features" class="features-section">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-rocket-launch"></i></div>
+                    <h3>Fast Delivery</h3>
+                    <p>Free express shipping on all orders over $100.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-shield-check"></i></div>
+                    <h3>Secure Payment</h3>
+                    <p>Your transactions are safeguarded with advanced encryption.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-headset"></i></div>
+                    <h3>24/7 Support</h3>
+                    <p>Our dedicated team is here to assist you around the clock.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="ph ph-arrow-u-up-left"></i></div>
+                    <h3>Easy Returns</h3>
+                    <p>30-day hassle-free return policy for peace of mind.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer id="about">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-text">MSH</span><span class="logo-dot">.</span>
+                </a>
+                <p>Curating the best of premium electronics for tech enthusiasts worldwide. Quality, innovation, and design in one place.</p>
+                <div class="social-links">
+                    <a href="#"><i class="ph-fill ph-instagram-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-twitter-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-facebook-logo"></i></a>
+                    <a href="#"><i class="ph-fill ph-youtube-logo"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#">Best Sellers</a></li>
+                    <li><a href="#">Audio</a></li>
+                    <li><a href="#">Wearables</a></li>
+                    <li><a href="#">Sale</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Support</h4>
+                <ul>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Track Order</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-newsletter">
+                <h4>Stay in the loop</h4>
+                <p>Subscribe to get special offers, free giveaways, and once-in-a-lifetime deals.</p>
+                <form class="newsletter-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Enter your email" required>
+                    <button type="submit"><i class="ph ph-paper-plane-right"></i></button>
+                </form>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MSH Official Store. All rights reserved.</p>
+            <div class="payment-methods">
+                <i class="ph ph-stripe-logo"></i>
+                <i class="ph ph-paypal-logo"></i>
+                <i class="ph ph-credit-card"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h3>Your Cart</h3>
+            <button class="close-btn" id="close-cart"><i class="ph ph-x"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <div class="empty-cart" id="empty-cart-msg">
+                <i class="ph ph-shopping-cart"></i>
+                <p>Your cart is empty.</p>
+                <a href="#shop" class="btn btn-secondary" onclick="document.getElementById('close-cart').click()">Start Shopping</a>
+            </div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-primary w-100 mb-2">Checkout</button>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="toast" class="toast">
+        <i class="ph ph-check-circle" style="color: var(--success)"></i>
+        <span>Item added to cart!</span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
